@@ -2,11 +2,14 @@
 
 ### Current Projects
 - [somantic.net](https://www.somantic.net/) - Real estate search engine and valuation for Germany powered by AI
+- [Dialingo: Cold Calling](https://play.google.com/store/apps/details?id=com.kretronik.dialingo) - Duolingo for Cold Calling
 - [reviewjanitor](https://github.com/vkresch/reviewjanitor) - Help Amazon sellers identify and remove policy-violating reviews from their products
 - [PantryOS](https://play.google.com/store/apps/details?id=com.kretronik.pantry) - Automate your pantry and get recipe recommendations
 - [TerminStimme](https://terminstimme.de/) - Automatischer Telefonassistent - kein Anruf bleibt unbeantwortet.
 
 ### Latest Blog Posts
+- [One GraphQL API for Germany's Real Estate](https://kretronik.com/blog/somantic-real-estate-api-germany/)
+- [Cold Calling Doesn't Have to Feel Like Punishment: Meet Dialingo](https://kretronik.com/blog/cold-calling-meet-dialingo/)
 - [Terminstimme.de: Wenn KI ans Telefon geht](https://kreschenski.com/post/24/)
 - [Stop Asking "What’s for Dinner?" - Meet PantryOS](https://kreschenski.com/post/22/)
 - [Talk to Your Property: Introducing Somantic’s New AI Real Estate Chatbot for Germany](https://kreschenski.com/post/21/)
