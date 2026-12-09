@@ -8,6 +8,7 @@
 - [TerminStimme](https://terminstimme.de/) - Automatischer Telefonassistent - kein Anruf bleibt unbeantwortet.
 
 ### Latest Blog Posts
+- [A Property Search API for Estate Agents: Postcode Lists, Buying Profiles and Comparables in One Query](https://kretronik.com/blog/somantic-api-for-estate-agents/)
 - [A Real Estate MCP Server for Germany: Let Your AI Assistant Search the Portals](https://kretronik.com/blog/somantic-mcp-server-property-search/)
 - [One GraphQL API for Germany's Real Estate](https://kretronik.com/blog/somantic-real-estate-api-germany/)
 - [Cold Calling Doesn't Have to Feel Like Punishment: Meet Dialingo](https://kretronik.com/blog/cold-calling-meet-dialingo/)
